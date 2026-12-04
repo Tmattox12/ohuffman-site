@@ -7,8 +7,9 @@ const VENTURES = [
   {
     name: 'LoveYourNextJob',
     category: 'AI Career Platform',
-    logo: '/ai-job.png',
-    tone: 'on-black',
+    logo: '/lynj-icon.png',
+    tone: 'app-icon',
+    logoHref: LYNJ_SITE_URL,
     status: 'Live',
     statusKind: 'live',
     links: [
@@ -80,9 +81,15 @@ export default function Ventures(){
             <div className="venture-list">
               {VENTURES.map(v => (
                 <article className="venture-card" key={v.name}>
-                  <div className={'product-logo-wrap ' + v.tone}>
-                    <img src={v.logo} alt={v.name} className="product-logo" />
-                  </div>
+                  {v.logoHref ? (
+                    <a className={'product-logo-wrap ' + v.tone} href={v.logoHref} target="_blank" rel="noopener noreferrer" aria-label={'Visit ' + v.name}>
+                      <img src={v.logo} alt={v.name} className="product-logo" />
+                    </a>
+                  ) : (
+                    <div className={'product-logo-wrap ' + v.tone}>
+                      <img src={v.logo} alt={v.name} className="product-logo" />
+                    </div>
+                  )}
 
                   <div className="venture-body">
                     <div className="venture-head">

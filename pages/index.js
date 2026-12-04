@@ -34,9 +34,9 @@ export default function Home() {
 
             <div className="product-grid">
               <div className="product-card">
-                <div className="product-logo-wrap on-black">
-                  <img src="/ai-job.png" alt="LoveYourNextJob" className="product-logo" />
-                </div>
+                <a className="product-logo-wrap app-icon" href={LYNJ_SITE_URL} target="_blank" rel="noopener noreferrer" aria-label="Visit LoveYourNextJob">
+                  <img src="/lynj-icon.png" alt="LoveYourNextJob" className="product-logo" />
+                </a>
                 <div className="product-body">
                   <h3>LoveYourNextJob</h3>
                   <div className="subtitle">AI Career Platform</div>

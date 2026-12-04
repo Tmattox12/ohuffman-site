@@ -63,6 +63,10 @@ a{color:var(--accent)}
 /* the box behind each mark matches that logo's own backdrop so the artwork bleeds seamlessly */
 .product-logo-wrap.on-white{background:#fff;border-color:rgba(255,255,255,0.65)}
 .product-logo-wrap.on-black{background:#000;border-color:rgba(255,255,255,0.14)}
+/* app icons carry their own rounded tile, so the box steps aside */
+.product-logo-wrap.app-icon{background:transparent;border-color:transparent;border-radius:22%}
+a.product-logo-wrap{transition:transform .15s ease}
+a.product-logo-wrap:hover{transform:translateY(-2px)}
 .product-logo-wrap img{width:100%;height:100%;display:block;object-fit:contain}
 /* this source PNG has wide whitespace baked in — scale past it so the mark reads
    at the same size as the others (the box is white, so the crop is invisible) */
