@@ -245,6 +245,9 @@ a.product-logo-wrap:hover{transform:translateY(-2px)}
 	.footer-legal{margin-top:12px}
 }
 
-/* Veritas subtitle: echoes the VFI logo (gray lead word, logo-gold "Financial Intelligence") */
-.subtitle.vfi{color:#cf9b26;text-transform:uppercase;letter-spacing:0.14em;font-size:12px}
-.subtitle.vfi .vfi-lead{color:var(--muted)}
+/* Product taglines: gray lead word, rest in each product's logo color */
+.subtitle.tagline{text-transform:uppercase;letter-spacing:0.14em;font-size:12px}
+.subtitle.tagline .lead{color:var(--muted)}
+.subtitle.tagline.lynj{color:#f28a4c}
+.subtitle.tagline.vfi{color:#cf9b26}
+.subtitle.tagline.emh{color:#4fc3e8}

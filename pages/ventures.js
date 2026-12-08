@@ -7,6 +7,7 @@ const VENTURES = [
   {
     name: 'LoveYourNextJob',
     category: 'AI Career Platform',
+    tagline: { lead: 'AI', rest: 'Career Platform', tone: 'lynj' },
     logo: '/lynj-icon.png',
     tone: 'app-icon',
     logoHref: LYNJ_SITE_URL,
@@ -26,7 +27,7 @@ const VENTURES = [
   {
     name: 'Veritas',
     category: 'Divorce Financial Intelligence',
-    vfi: true,
+    tagline: { lead: 'Divorce', rest: 'Financial Intelligence', tone: 'vfi' },
     logo: '/veritas.jpg',
     tone: 'on-white',
     status: 'Under development',
@@ -40,14 +41,15 @@ const VENTURES = [
   },
   {
     name: 'EmpowerMeHealth',
-    category: 'Healthcare Connection App',
+    category: 'Addiction Recovery Connection App',
+    tagline: { lead: 'Addiction', rest: 'Recovery Connection App', tone: 'emh' },
     logo: '/empowermehealth.png',
     tone: 'on-white',
     status: 'Under development',
     statusKind: 'dev',
-    summary: 'Connecting people to the care they need with clarity, compassion, and confidence.',
+    summary: 'Connecting people facing addiction to the treatment and support they need, the moment they’re ready to reach out.',
     points: [
-      'Helps people find and reach the right care without guesswork',
+      'Helps people find and reach treatment, recovery, and support services without guesswork',
       'Plain-language guidance in place of insurance and referral jargon',
       'Designed out of lived experience navigating complex care systems',
     ],
@@ -59,7 +61,7 @@ export default function Ventures(){
     <div>
       <Seo
         title="Ventures"
-        description="Three products from The O-Huffman Group: the LoveYourNextJob AI career platform, Veritas divorce financial intelligence, and the EmpowerMeHealth care connection app."
+        description="Three products from The O-Huffman Group: the LoveYourNextJob AI career platform, Veritas divorce financial intelligence, and the EmpowerMeHealth addiction recovery app."
       />
       <Header />
 
@@ -97,9 +99,7 @@ export default function Ventures(){
                       <h3>{v.name}</h3>
                       <span className={v.statusKind === 'soon' ? 'badge-soon' : 'learn disabled'}>{v.status}</span>
                     </div>
-                    {v.vfi
-                      ? <div className="subtitle vfi"><span className="vfi-lead">Divorce</span> Financial Intelligence</div>
-                      : <div className="subtitle">{v.category}</div>}
+                    <div className={"subtitle tagline " + v.tagline.tone}><span className="lead">{v.tagline.lead}</span> {v.tagline.rest}</div>
                     <p>{v.summary}</p>
                     <ul className="venture-points">
                       {v.points.map(p => <li key={p}>{p}</li>)}
@@ -120,8 +120,8 @@ export default function Ventures(){
           <div className="container">
             <div className="nico-inner">
               <h2 style={{marginTop:0}}>Why these three</h2>
-              <p>Every product here started with the same frustration: watching capable people get lost inside systems that were never built to be understood. A job search that hides what a role really wants. Divorce financials that take weeks to make sense of. A care network that expects you to already know the rules.</p>
-              <p>The success of The O‑Huffman Group helps fund the future of <strong>Nico’s Place</strong>, a space built to honor his story and provide families with the clarity, care, and resources they deserve.</p>
+              <p>Every product here started with the same frustration: watching capable people get lost inside systems that were never built to be understood. A job search that hides what a role really wants. Divorce financials that take weeks to make sense of. Addiction care that expects you to already know the rules, at the moment you can least afford to wait.</p>
+              <p>The success of The O‑Huffman Group helps fund the future of <strong>Nico’s Place</strong>, a space built to honor his story and provide families with the care and resources they deserve.</p>
               <p style={{marginTop:12}}>
                 <a className="cta secondary" href="/contact">Get in touch</a>
                 <a className="cta" href="https://nicosplace.org" target="_blank" rel="noopener noreferrer" style={{marginLeft:12}}>Learn about Nico’s Place</a>

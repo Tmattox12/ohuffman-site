@@ -39,7 +39,7 @@ export default function Home() {
                 </a>
                 <div className="product-body">
                   <h3>LoveYourNextJob</h3>
-                  <div className="subtitle">AI Career Platform</div>
+                  <div className="subtitle tagline lynj"><span className="lead">AI</span> Career Platform</div>
                   <p>Verified openings straight from company career pages, with a résumé and cover letter tailored to each role. Nothing is sent until you approve it.</p>
                   <div className="status status-links">
                     <a className="learn" href={LYNJ_SITE_URL} target="_blank" rel="noopener noreferrer">Visit site</a>
@@ -54,7 +54,7 @@ export default function Home() {
                 </div>
                 <div className="product-body">
                   <h3>Veritas</h3>
-                  <div className="subtitle vfi"><span className="vfi-lead">Divorce</span> Financial Intelligence</div>
+                  <div className="subtitle tagline vfi"><span className="lead">Divorce</span> Financial Intelligence</div>
                   <p>Powerful software that turns complex divorce financials into clear, actionable insights for family law teams.</p>
                   <div className="status"><span className="learn disabled">Under development</span></div>
                 </div>
@@ -66,8 +66,8 @@ export default function Home() {
                 </div>
                 <div className="product-body">
                   <h3>EmpowerMeHealth</h3>
-                  <div className="subtitle">Healthcare Connection App</div>
-                  <p>Connecting people to the care they need with clarity, compassion, and confidence.</p>
+                  <div className="subtitle tagline emh"><span className="lead">Addiction</span> Recovery Connection App</div>
+                  <p>Connecting people facing addiction to the treatment and support they need, the moment they’re ready to reach out.</p>
                   <div className="status"><span className="learn disabled">Under development</span></div>
                 </div>
               </div>
