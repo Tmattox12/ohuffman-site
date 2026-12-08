@@ -25,12 +25,12 @@ const VENTURES = [
   },
   {
     name: 'Veritas',
-    category: 'Legal Financial Intelligence',
+    category: 'Divorce Financial Intelligence',
     logo: '/veritas.jpg',
     tone: 'on-white',
     status: 'Under development',
     statusKind: 'dev',
-    summary: 'Powerful software that transforms financial data into clear, actionable insights for legal and professional teams.',
+    summary: 'Powerful software that turns complex divorce financials into clear, actionable insights for family law teams.',
     points: [
       'Turns raw financial records into summaries a team can actually present',
       'Built for legal and professional teams who need defensible numbers quickly',

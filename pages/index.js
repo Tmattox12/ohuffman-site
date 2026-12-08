@@ -54,8 +54,8 @@ export default function Home() {
                 </div>
                 <div className="product-body">
                   <h3>Veritas</h3>
-                  <div className="subtitle">Legal Financial Intelligence</div>
-                  <p>Powerful software that transforms financial data into clear, actionable insights for legal and professional teams.</p>
+                  <div className="subtitle">Divorce Financial Intelligence</div>
+                  <p>Powerful software that turns complex divorce financials into clear, actionable insights for family law teams.</p>
                   <div className="status"><span className="learn disabled">Under development</span></div>
                 </div>
               </div>
