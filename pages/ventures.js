@@ -26,6 +26,7 @@ const VENTURES = [
   {
     name: 'Veritas',
     category: 'Divorce Financial Intelligence',
+    vfi: true,
     logo: '/veritas.jpg',
     tone: 'on-white',
     status: 'Under development',
@@ -96,7 +97,9 @@ export default function Ventures(){
                       <h3>{v.name}</h3>
                       <span className={v.statusKind === 'soon' ? 'badge-soon' : 'learn disabled'}>{v.status}</span>
                     </div>
-                    <div className="subtitle">{v.category}</div>
+                    {v.vfi
+                      ? <div className="subtitle vfi"><span className="vfi-lead">Divorce</span> Financial Intelligence</div>
+                      : <div className="subtitle">{v.category}</div>}
                     <p>{v.summary}</p>
                     <ul className="venture-points">
                       {v.points.map(p => <li key={p}>{p}</li>)}

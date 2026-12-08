@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
+import { useRouter } from 'next/router'
 
 export default function Header(){
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
+  const { pathname } = useRouter()
   useEffect(()=>{
     const onScroll = () => setScrolled(window.scrollY > 24)
     window.addEventListener('scroll', onScroll, { passive: true })
@@ -43,6 +45,7 @@ export default function Header(){
         </button>
 
         <nav className={"nav" + (open ? ' open' : '')}>
+          {pathname !== '/' && <Link href="/">Home</Link>}
           <Link href="/about">About</Link>
           <Link href="/ventures">Ventures</Link>
           <Link href="/contact">Contact</Link>

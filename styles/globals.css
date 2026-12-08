@@ -244,3 +244,7 @@ a.product-logo-wrap:hover{transform:translateY(-2px)}
 	.footer{padding-top:16px}
 	.footer-legal{margin-top:12px}
 }
+
+/* Veritas subtitle: echoes the VFI logo (gray lead word, logo-gold "Financial Intelligence") */
+.subtitle.vfi{color:#cf9b26;text-transform:uppercase;letter-spacing:0.14em;font-size:12px}
+.subtitle.vfi .vfi-lead{color:var(--muted)}
