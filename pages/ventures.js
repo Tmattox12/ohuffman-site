@@ -32,8 +32,8 @@ const VENTURES = [
     statusKind: 'dev',
     summary: 'Powerful software that turns complex divorce financials into clear, actionable insights for family law teams.',
     points: [
-      'Turns raw financial records into summaries a team can actually present',
-      'Built for legal and professional teams who need defensible numbers quickly',
+      'Turns both spouses’ raw financial records into summaries a team can actually present',
+      'Built for divorce attorneys and family law teams who need defensible numbers quickly',
       'Cuts the manual spreadsheet work that consumes case-preparation hours',
     ],
   },
@@ -58,7 +58,7 @@ export default function Ventures(){
     <div>
       <Seo
         title="Ventures"
-        description="Three products from The O-Huffman Group: the LoveYourNextJob AI career platform, Veritas legal financial intelligence, and the EmpowerMeHealth care connection app."
+        description="Three products from The O-Huffman Group: the LoveYourNextJob AI career platform, Veritas divorce financial intelligence, and the EmpowerMeHealth care connection app."
       />
       <Header />
 
@@ -67,7 +67,7 @@ export default function Ventures(){
           <div className="hero-inner">
             <div className="hero-divider" />
             <h1 className="hero-title">Ventures</h1>
-            <div className="hero-sub">Three products with one goal: software that gives people clarity when the system does not.</div>
+            <div className="hero-sub">Three products with one goal: getting people the answers, opportunities, and care they need when the system stands in the way.</div>
           </div>
         </section>
 
@@ -117,7 +117,7 @@ export default function Ventures(){
           <div className="container">
             <div className="nico-inner">
               <h2 style={{marginTop:0}}>Why these three</h2>
-              <p>Every product here started with the same frustration: watching capable people get lost inside systems that were never built to be understood. A job search that hides what a role really wants. Financial records that take weeks to make sense of. A care network that expects you to already know the rules.</p>
+              <p>Every product here started with the same frustration: watching capable people get lost inside systems that were never built to be understood. A job search that hides what a role really wants. Divorce financials that take weeks to make sense of. A care network that expects you to already know the rules.</p>
               <p>The success of The O‑Huffman Group helps fund the future of <strong>Nico’s Place</strong>, a space built to honor his story and provide families with the clarity, care, and resources they deserve.</p>
               <p style={{marginTop:12}}>
                 <a className="cta secondary" href="/contact">Get in touch</a>
